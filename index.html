@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DevLanches: lanches caprichados para dar energia às suas ideias. Confira nosso cardápio e peça pelo WhatsApp.">
+
+    <title>DevLanches | Seu lanche sem bugs</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Rubik:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="menu">
+
+        <h2>Dev<span>Lanches</span></h2>
+
+        <div class="imagem-icon">
+            <img src="img/logo.png " alt="Icon DevLanches">
+        </div>
+
+        <a href="#inicio">🏠︎ㅤㅤㅤInício</a>
+        <a href="#cardapio">☕︎ㅤㅤCardápio</a>
+        <a href="#sobre">🗣ㅤㅤSobre nós</a>
+        <a href="#depoimentos">✉︎ㅤ­­­­­Depoimentos</a>
+        <a href="#contato">☎︎ㅤㅤContato</a>
+
+        <button class="botao-tema" id="botaoTema" onclick="mudarTema()">
+            ☀
+        </button>
+
+        <a href="pedido.html" class="botaoVerPedido">
+            ⛟ㅤMeus pedidos
+        </a>
+
+    </div>
+
+    <div class="pagina">
+
+        <main>
+
+            <section class="inicio" id="inicio">
+
+                <div class="texto-inicio">
+
+                    <h1>
+                        Programe já 
+                        <br>
+                        <span>o seu pedido!</span>
+                    </h1>
+
+                    <p>
+                       Não fique preso em um loop de fome! Temos hambúrgueres, acompanhamentos e bebidas para você.
+                    </p>
+
+                    <div class="botoes-inicio">
+
+                        <a class="botao" href="#cardapio">
+                            Ver cardápio 
+                        </a>
+
+                        <a class="link-secundario" href="#sobre">
+                            Nos conheça ❤︎
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <div class="imagem-inicio">
+                    <img src="img/hamburgerInicio.png" alt="Hambúrguer DevLanches">
+                </div>
+
+            </section>
+
+            <section class="parte cardapio" id="cardapio">
+
+                <div class="titulo">
+
+                    <span class="subtitulo">CARDÁPIO</span>
+
+                    <h2>
+                        Faça seu <span>pedido</span>
+                    </h2>
+
+                </div>
+
+                <div class="busca-filtros">
+
+                    <input type="search" id="buscaProduto" placeholder="Buscar no cardápio..." aria-label="Buscar produto">
+
+                    <select id="filtroCategoria" aria-label="Filtrar categoria">
+                        <option value="todos">Todas as opções</option>
+                        <option value="bebidas 𐃯">Bebidas</option>
+                        <option value="combos - OFERTA RELÂMPAGO ⚡︎">Combos</option>
+                        <option value="lanches ♨">Lanches</option>
+                    </select>
+
+                </div>
+
+                <div class="produtos" id="listaProdutos"></div>
+
+            </section>
+
+            <section class="sobre" id="sobre">
+
+                <div class="imagem-sobre">
+                    <img src="img/HamburguerImage.jpg" alt="">
+                </div>
+
+                <div class="texto-sobre">
+
+                    <span class="subtitulo">QUEM SOMOS</span>
+
+                    <h2>
+                        Dê um <span>break</span> na sua rotina de código e aproveite uma pausa cheia de sabor!
+                    </h2>
+
+                    <p>
+                        Criada em 2026, a DevLanches surgiu para oferecer um espaço descontraído onde jovens e estudantes possam encontrar os amigos e aproveitar bons momentos com um lanche delicioso!
+                    </p>
+
+                    <p>
+                        Nosso objetivo é oferecer um atendimento rápido, ingredientes de qualidade e opções deliciosas para tornar cada pedido uma experiência especial.
+                    </p>
+
+                    <a class="botao" href="#contato">
+                        Venha conhecer
+                    </a>
+
+                </div>
+
+            </section>
+
+            <section class="parte depoimentos" id="depoimentos">
+
+                <div class="titulo">
+
+                    <span class="subtitulo">FEEDBACK DOS CLIENTES</span>
+
+                    <h2>
+                        Quem prova, <span>aprova!</span>
+                    </h2>
+
+                </div>
+
+                <div class="avaliacoes">
+
+                    <article class="avaliacao">
+
+                        <div class="estrelas">★★★★★</div>
+
+                        <p>“Lanches deliciosos. A cada compra eu me surpreendo mais!”</p>
+
+                        <strong>Camila B.</strong>
+                        <small>Estudante</small>
+
+                    </article>
+
+                    <article class="avaliacao">
+
+                        <div class="estrelas">★★★★★</div>
+
+                        <p>“A batata é super crocante e saborosa. O pedido chegou rapido e certinho.”</p>
+
+                        <strong>Ruan G.</strong>
+                        <small>Cliente</small>
+
+                    </article>
+
+                    <article class="avaliacao">
+
+                        <div class="estrelas">★★★★★</div>
+
+                        <p>“Cardápio super variado, e os lanches são caprichados. Recomendo!”</p>
+
+                        <strong>Mayzzia V.</strong>
+                        <small>Cliente</small>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <section class="contato" id="contato">
+
+                <div>
+
+                    <span class="subtitulo">VENHA MATAR A SUA FOME</span>
+
+                    <h2>Dê um duplo clique no sabor e escolha seu próximo lanche!</h2>
+
+                    <p>Faça seu pedido ou fale com a gente.</p>
+
+                </div>
+
+                <div class="dados-contato">
+
+                    <p>📞 (83) 4002-8922</p>
+                    <p>✉️ devlanches@gmail.com</p>
+                    <p>📍 Centro, Catolé do Rocha - PB</p>
+                    <p>🕒 Segunda à Sexta, das 17h às 22h</p>
+
+                    <a class="botao-whatsapp" href="https://wa.me/558340028922?text=Ol%C3%A1!%20Quero%20fazer%20um%20pedido." target="_blank" rel="noopener">
+                        ✆ - WhatsApp
+                    </a>
+
+                    <a class="botao-whatsapp" href="https://www.instagram.com/dev.lanches2026/" target="" rel="">
+                        🅾 - Instagram
+                    </a>
+                    
+                    <a class="botao-whatsapp" href="https://www.facebook.com/dev.lanches2026/" target="" rel="">
+                        𝐟 - Facebook 
+                    </a>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer>
+
+            <a class="logo logo-rodape" href="#inicio">
+
+                <span>
+                    Dev<span class="logo-destaque">Lanches</span>
+    
+                </span>
+
+            </a>
+
+            <p>Desenvolvido por Camila Borges, Mayzzia Vitória e Ruan Gonçalves - © 2026 DevLanches. </p>
+
+        </footer>
+
+    </div>
+
+    <div id="areaAvisos" class="area-avisos"></div>
+
+</body>
+</html>
