@@ -3,7 +3,7 @@ let produtos = [
   { id: 2, nome: "Combo 2", categoria: "combos - OFERTA RELÂMPAGO ⚡︎", descricao: "Cachorro-quente completo, Coca Cola e Batata frita", preco: 23.00, imagem: "img/CQCB.png" },
   { id: 3, nome: "Combo 3", categoria: "combos - OFERTA RELÂMPAGO ⚡︎", descricao: "Hambúrguer completo, Suco e Batata Frita", preco: 23.50, imagem: "img/HSB.png" },
   { id: 4, nome: "Fanta", categoria: "bebidas 𐃯", descricao: "Fanta de Lata", preco: 3.50, imagem: "img/FantaImage.png" },
-  { id: 5, nome: "Coca Cola", categoria: "bebidas 𐃯", descricao: "Coca Cola de Lata", preco: 3.50, imagem: "img/cocaCola3.png" },
+  { id: 5, nome: "Coca Cola", categoria: "bebidas 𐃯", descricao: "Coca Cola de Lata", preco: 3.50, imagem: "img/CocaCola3.png" },
   { id: 6, nome: "Suco de Laranja", categoria: "bebidas 𐃯", descricao: "Suco Natural de Laranja", preco: 3.00, imagem: "img/SucoImage.png" },
   { id: 7, nome: "Popeyes", categoria: "lanches ♨", descricao: "Frangos empanados e temperados", preco: 10.00, imagem: "img/popeyesImage.png" },
   { id: 8, nome: "Hambúrguer", categoria: "lanches ♨", descricao: "Hambúrguer completo solitário", preco: 8.00, imagem: "img/hamburguerImage.png" },
